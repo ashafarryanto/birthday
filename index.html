@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="For You, My Favorite Story — Kejutan ulang tahun 18 Desember untuk Alifvia Rizky Ferlinda (Via)." />
+  <title>For You, My Favorite Story — Via</title>
+
+  <!-- Google Fonts: Cormorant Garamond, Playfair Display, DM Sans, Great Vibes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body class="is-locked">
+  <!-- Subtle paper/grain texture + subtle Javanese geometric accent -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="javanese-border-frame" aria-hidden="true"></div>
+
+  <!-- Floating persistent audio control -->
+  <aside class="audio-widget" id="audioWidget" aria-label="Kontrol musik latar">
+    <button
+      type="button"
+      class="audio-btn"
+      id="audioToggleBtn"
+      aria-pressed="false"
+      aria-label="Putar atau jeda musik latar"
+    >
+      <span class="audio-bars" id="audioBars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="audio-label" id="audioLabel">Music Off</span>
+    </button>
+    <p class="audio-note" id="audioStatusNote" role="status" aria-live="polite"></p>
+  </aside>
+
+  <!-- Audio element (started after user interaction) -->
+  <audio id="bgMusic" preload="metadata" loop>
+    <source src="./assets/audio/background-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- SECTION 1 — THE BEGINNING -->
+  <header class="opening-gate" id="section-1" aria-label="Pembuka kejutan">
+    <div class="opening-backdrop" aria-hidden="true">
+      <img
+        src="./assets/images/portrait-04.jpeg"
+        alt=""
+        class="opening-bg-image"
+        loading="eager"
+      />
+      <div class="opening-scrim"></div>
+    </div>
+
+    <div class="opening-content">
+      <p class="opening-kicker">18 DESEMBER · LAHIR 2004 · ALIFVIA RIZKY FERLINDA</p>
+      <h1 class="opening-title">For You, My Favorite Story.</h1>
+      <p class="opening-subtitle">
+        A little celebration of your existence, your journey, and everything you are becoming.
+      </p>
+
+      <div class="opening-teasers">
+        <p class="teaser-line">“Hey, today is a little different.”</p>
+        <p class="teaser-line">“I made something special for you.”</p>
+      </div>
+
+      <button type="button" class="cta-button" id="openSurpriseBtn">
+        <span>Open Your Surprise</span>
+        <span class="cta-arrow" aria-hidden="true">→</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN EXPERIENCE -->
+  <main id="mainExperience" class="main-experience" hidden>
+    <!-- Compact section navigation -->
+    <nav class="section-nav" aria-label="Navigasi bagian cerita">
+      <a href="#section-2">18 Des</a>
+      <a href="#section-3">Cerita Kita</a>
+      <a href="#section-4">Surat Buat Via</a>
+      <a href="#section-5">D3 → D4 PENS</a>
+      <a href="#section-6">Doa & Harapan</a>
+      <a href="#section-7">One Last Thing</a>
+    </nav>
+
+    <!-- SECTION 2 — DECEMBER 18 -->
+    <section class="section section-birthday" id="section-2" aria-labelledby="birthday-heading">
+      <div class="floating-elements" aria-hidden="true">
+        <span class="float-petal p1"></span>
+        <span class="float-petal p2"></span>
+        <span class="float-ring r1"></span>
+      </div>
+
+      <div class="container birthday-grid">
+        <div class="birthday-number-wrap reveal-item">
+          <span class="birthday-eyebrow">18 DESEMBER · SUGENG AMBAL WARSA</span>
+          <div class="birthday-number" aria-label="18">18</div>
+          <p class="birthday-born-year">Lahir 2004 · Alifvia Rizky Ferlinda</p>
+        </div>
+
+        <div class="birthday-portrait-card reveal-item">
+          <div class="portrait-frame">
+            <img
+              src="./assets/images/portrait-03.jpeg"
+              alt="Potret tenang dan hangat Alifvia Rizky Ferlinda untuk perayaan 18 Desember"
+              class="crop-focus-top"
+              loading="eager"
+            />
+          </div>
+          <p class="portrait-caption">Eighteen, and a quiet warmth in every glance.</p>
+        </div>
+
+        <div class="birthday-message reveal-item">
+          <p class="section-tag">HAPPY BIRTHDAY · VIA</p>
+          <h2 id="birthday-heading" class="section-heading">
+            Selamat ulang tahun, <span class="nickname-slot" data-nickname-slot>Via</span>.
+          </h2>
+          <p class="body-copy">
+            Di tengah hari-hari yang kadang ramai, kadang capek, dan sering bikin kita buru-buru,
+            aku pengin berhenti sebentar buat ngerayain hari lahirmu. Nggak perlu yang ribet atau
+            terlalu heboh—cukup rasa syukur yang tulus karena kamu ada, tumbuh pelan-pelan,
+            dan tetap jalan terus sama caramu sendiri.
+          </p>
+          <p class="body-copy">
+            Semoga hari ini bawa rasa adem dan senyum yang lebih ringan buatmu,
+            <span class="nickname-slot" data-nickname-slot>Ay</span>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — LITTLE PIECES OF US -->
+    <section class="section section-gallery" id="section-3" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header reveal-item">
+          <p class="section-tag">SECTION 03 · LITTLE PIECES OF US</p>
+          <h2 id="gallery-heading" class="section-heading">Potongan Kecil dari Hari-Hari Kita</h2>
+          <p class="section-lead">
+            Dari ekspresi iseng, hari santai, sampai momen yang pelan-pelan punya arti. Klik fotonya
+            kalau pengin lihat lebih jelas.
+          </p>
+        </div>
+
+        <!-- Gallery items are rendered dynamically by js/script.js from curated inventory -->
+        <div class="scrapbook-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — A LETTER FROM ME -->
+    <section class="section section-letter" id="section-4" aria-labelledby="letter-heading">
+      <div class="container letter-container">
+        <div class="section-header centered reveal-item">
+          <p class="section-tag">SECTION 04 · A LETTER FROM ME</p>
+          <h2 id="letter-heading" class="section-heading">Surat Kecil Buat Kamu</h2>
+          <p class="section-lead">
+            Ditulis pelan-pelan pakai bahasa yang apa adanya—biar gampang dibaca dan terasa dekat.
+          </p>
+        </div>
+
+        <div class="letter-controls reveal-item">
+          <button
+            type="button"
+            class="secondary-button"
+            id="toggleLetterBtn"
+            aria-expanded="true"
+            aria-controls="letterPaper"
+          >
+            Lipat Surat
+          </button>
+        </div>
+
+        <article class="letter-paper is-open reveal-item" id="letterPaper">
+          <div class="letter-inner">
+            <p class="letter-salutation">
+              Buat <span class="nickname-slot" data-nickname-slot>Via</span>,
+            </p>
+
+            <p class="letter-paragraph">
+              Jujur, aku sering ngerasa lucu sekaligus bersyukur lihat perjalanan kita sampai di
+              titik ini. Dulu mungkin masih ada canggungnya, masih raba-raba, belum sedekat
+              sekarang—tapi pelan-pelan semuanya nemu ritmenya sendiri.
+            </p>
+
+            <p class="letter-paragraph">
+              Makasih ya sudah hadir dan jadi bagian dari hariku. Keberadaanmu itu berharga buatku,
+              bukan karena semuanya harus selalu sempurna, tapi karena caramu ada, caramu ketawa,
+              dan cara kamu bikin banyak hal kecil jadi gampang diingat.
+            </p>
+
+            <p class="letter-paragraph">
+              Aku masih ingat banget momen H-1 Idulfitri—baru satu kesempatan itu aku bisa ketemu
+              kamu setelah lulus D3. Terus ada juga foto perayaan kita setelah dinyatakan lolos sidang
+              tugas akhir, yang kondisinya masih basah habis perayaan dan aku sendiri masih rada
+              <em>awkward</em> karena hubungan kita masih baru dan belum terlalu dekat. Dari situ
+              semuanya pelan-pelan nyambung dan makin kerasa hangatnya.
+            </p>
+
+            <p class="letter-paragraph">
+              Ke depannya, aku nggak janji hidup bakal selalu enteng. Tapi aku pengin kamu tahu
+              kalau dukunganku buatmu beneran ada. Pas kamu lagi capek, lagi mikir keras, atau
+              lagi pengin didengerin aja—aku di sini. Pelan-pelan aja ya, nggak usah buru-buru
+              nyalahin diri sendiri.
+            </p>
+
+            <p class="letter-paragraph letter-ai-note">
+              Oh iya, maaf ya kalau sebagian susunan kata dan tampilan di halaman ini dirapiin
+              pakai bantuan AI—tapi rasa, cerita, dan sayangnya murni dari aku buat kamu.
+            </p>
+
+            <div class="letter-signoff">
+              <p class="letter-closing-line">Tetap jadi diri sendiri yang bikin kangen,</p>
+              <p class="letter-signature">
+                Untukmu, <span class="nickname-slot" data-nickname-slot>Ndoro Putri</span>
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — TO THE GIRL WHO NEVER GIVES UP -->
+    <section class="section section-journey" id="section-5" aria-labelledby="journey-heading">
+      <div class="container journey-layout">
+        <div class="journey-story reveal-item">
+          <p class="section-tag">SECTION 05 · D3 → D4 TEKNIK ELEKTRO PENS</p>
+          <h2 id="journey-heading" class="section-heading">To The Girl Who Never Gives Up</h2>
+
+          <p class="body-copy">
+            Aku ngerti banget perjalananmu setelah lulus D3 itu nggak selalu gampang. Ada fase
+            cari lowongan kerja, nunggu kabar yang nggak pasti, nimbang-nimbang langkah, dan ngerasain
+            capek yang kadang nggak semua orang tahu.
+          </p>
+
+          <p class="body-copy">
+            Sampai akhirnya kamu mutusin buat lanjut D4 Teknik Elektro di PENS tahun ini—aku bangga
+            banget sama usahamu. Aku ngehargain tiap proses yang lagi kamu jalanin sekarang,
+            termasuk hari-hari yang rasanya berat atau hasilnya belum kelihatan instan.
+          </p>
+
+          <blockquote class="journey-quote">
+            “Kamu nggak harus selalu kelihatan kuat, <span data-nickname-slot>dek</span>. Nggak apa-apa
+            kalau suatu hari ngerasa capek, dan telat atau jeda apa pun nggak pernah ngurangin
+            nilaimu.”
+          </blockquote>
+
+          <p class="body-copy">
+            Perjuangan buat lulus memang belum selesai, dan aku yakin kamu bisa nyampe ke tujuanmu
+            dengan caramu sendiri—nggak perlu ngebebanin diri harus selalu sempurna. Semoga kuliahnya
+            lancar, bisa selesai tepat waktu, dan aku bakal terus dukung serta doain kamu.
+          </p>
+        </div>
+
+        <aside class="journey-visuals reveal-item" aria-label="Potret perjalanan dan proses">
+          <figure class="journey-photo-card">
+            <img
+              src="./assets/images/memory-06.jpeg"
+              alt="Memegang lembaran kertas dengan ekspresi santai"
+              loading="lazy"
+            />
+            <figcaption>Tiap halaman dan proses punya ceritanya masing-masing.</figcaption>
+          </figure>
+          <figure class="journey-photo-card offset-card">
+            <img
+              src="./assets/images/memory-11.jpeg"
+              alt="Senyum hangat di dalam ruangan saat menjalani hari"
+              class="crop-focus-top"
+              loading="lazy"
+            />
+            <figcaption>Tetap semangat ya, pelan-pelan pasti sampai.</figcaption>
+          </figure>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SECTION 6 — EVERYTHING I WISH FOR YOU -->
+    <section class="section section-wishes" id="section
