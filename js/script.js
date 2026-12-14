@@ -19,8 +19,6 @@
     {
       src: './assets/images/portrait-01.jpeg',
       alt: 'Potret santai menopang dagu di atas kasur dengan ekspresi tenang',
-      caption: 'Hari santai yang apa adanya.',
-      tag: 'Polaroid · Santai',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-top'
@@ -28,8 +26,6 @@
     {
       src: './assets/images/portrait-02.jpeg',
       alt: 'Potret duduk santai di ruangan dengan senyum lembut',
-      caption: 'Senyum kalem yang nggak perlu banyak gaya.',
-      tag: 'Collage · Adem',
       cardStyle: 'style-collage',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-top'
@@ -37,8 +33,6 @@
     {
       src: './assets/images/memory-01.jpeg',
       alt: 'Foto memakai helm bening dengan senyum tipis yang manis',
-      caption: 'Iseng pakai helm bening, tapi senyumnya tetep kena.',
-      tag: 'Polaroid · Iseng',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -46,8 +40,6 @@
     {
       src: './assets/images/memory-02.jpeg',
       alt: 'Ekspresi lucu mengangkat kedua tangan seperti cakar',
-      caption: 'Mode jahil kalau lagi nggak jaim.',
-      tag: 'Collage · Jahil',
       cardStyle: 'style-collage',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -55,8 +47,6 @@
     {
       src: './assets/images/memory-09.jpeg',
       alt: 'Pose santai tengkurap di kasur dengan senyum hangat',
-      caption: 'Rebahan sore yang bikin betah.',
-      tag: 'Polaroid · Kamar',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -64,8 +54,6 @@
     {
       src: './assets/images/memory-08.jpeg',
       alt: 'Berbaring santai menyamping di kamar',
-      caption: 'Pelan-pelan nurunin pace di sela hari.',
-      tag: 'Collage · Rehat',
       cardStyle: 'style-collage',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -73,8 +61,6 @@
     {
       src: './assets/images/memory-10.jpeg',
       alt: 'Mengenakan luaran merah muda lembut sambil mengacungkan dua jari',
-      caption: 'Warna lembut dan senyum yang gampang bikin tenang.',
-      tag: 'Polaroid · Soft Pink',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -82,8 +68,6 @@
     {
       src: './assets/images/memory-12.jpeg',
       alt: 'Foto bergaya arsip bertanggal 09/13/24',
-      caption: 'Potongan arsip 09/13/24 yang ikut kesimpen.',
-      tag: 'Scrapbook · 09/13/24',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-top'
@@ -91,8 +75,6 @@
     {
       src: './assets/images/memory-13.jpeg',
       alt: 'Senyum lebar di luar ruangan dengan kaus hitam',
-      caption: 'Senyum cerah di tengah hari biasa.',
-      tag: 'Masonry · Siang',
       cardStyle: 'style-masonry',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-center'
@@ -100,8 +82,6 @@
     {
       src: './assets/images/memory-05.jpeg',
       alt: 'Berhijab cokelat keabu-abuan di dalam ruangan sambil mengacungkan dua jari',
-      caption: 'Tetap jalan terus di ruang-ruang keseharian.',
-      tag: 'Polaroid · Proses',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -109,8 +89,6 @@
     {
       src: './assets/images/memory-07.jpeg',
       alt: 'Berhijab keabu-abuan di area rumah pada malam hari sambil mengacungkan jempol',
-      caption: 'Hangatnya masih kerasa sampai malam.',
-      tag: 'Masonry · Malam',
       cardStyle: 'style-masonry',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-top'
@@ -118,8 +96,6 @@
     {
       src: './assets/images/memory-04.jpeg',
       alt: 'Momen luar ruangan bersama keluarga dan bayi dengan senyum hangat',
-      caption: 'Potret hangat di luar ruangan bareng keluarga dan si kecil.',
-      tag: 'Masonry · Keluarga',
       cardStyle: 'style-masonry',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-upper-mid'
@@ -127,8 +103,6 @@
     {
       src: './assets/images/memory-14.jpeg',
       alt: 'Foto ramai bersama teman-teman pada malam hari di luar ruangan',
-      caption: 'Ramai-ramai malam hari bareng teman-teman.',
-      tag: 'Masonry · Teman',
       cardStyle: 'style-masonry',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-upper-mid'
@@ -136,8 +110,6 @@
     {
       src: './assets/images/memory-15.jpeg',
       alt: 'Foto kelompok besar dengan pose tangan terbuka ke depan',
-      caption: 'Satu frame rame-rame yang punya cerita sendiri.',
-      tag: 'Scrapbook · Rombongan',
       cardStyle: 'style-collage',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-center'
@@ -145,8 +117,6 @@
     {
       src: './assets/images/memory-03.jpeg',
       alt: 'Foto berdua sehari sebelum Hari Raya Idulfitri setelah lulus D3',
-      caption: 'H-1 Idulfitri—kesempatan pertama bisa ketemu setelah lulus D3.',
-      tag: 'Polaroid · H-1 Lebaran',
       cardStyle: 'style-polaroid',
       ratioClass: 'ratio-4-3',
       focusClass: 'crop-focus-top'
@@ -154,8 +124,6 @@
     {
       src: './assets/images/portrait-04.jpeg',
       alt: 'Potret bernuansa pencahayaan hangat temaram',
-      caption: 'Cahaya temaram yang kalem dan dalam.',
-      tag: 'Collage · Temaram',
       cardStyle: 'style-collage',
       ratioClass: 'ratio-3-4',
       focusClass: 'crop-focus-top'
@@ -206,6 +174,7 @@
      2. BACKGROUND MUSIC SYSTEM (SAFE FALLBACK WHEN MP3 IS MISSING)
      ======================================================================== */
   function setAudioUI(isPlaying, message = '') {
+    if (!audioToggleBtn || !audioLabel || !audioStatusNote) return;
     audioToggleBtn.classList.toggle('is-playing', isPlaying);
     audioToggleBtn.setAttribute('aria-pressed', String(isPlaying));
     audioLabel.textContent = isPlaying ? 'Music On' : 'Music Off';
@@ -254,45 +223,60 @@
     setAudioUI(false, '');
   }
 
-  audioToggleBtn.addEventListener('click', () => {
-    if (!bgMusic) return;
-    if (bgMusic.paused) {
-      playBackgroundMusic();
-    } else {
-      pauseBackgroundMusic();
-    }
-  });
+  if (audioToggleBtn) {
+    audioToggleBtn.addEventListener('click', () => {
+      if (!bgMusic) return;
+      if (bgMusic.paused) {
+        playBackgroundMusic();
+      } else {
+        pauseBackgroundMusic();
+      }
+    });
+  }
 
   /* ========================================================================
      3. OPENING GATE TRANSITION ("Open Your Surprise")
      ======================================================================== */
-  function unlockExperience() {
-    openingGate.classList.add('is-exiting');
-    mainExperience.hidden = false;
-
-    window.setTimeout(() => {
-      body.classList.remove('is-locked');
+  function revealMainContent() {
+    if (mainExperience) mainExperience.hidden = false;
+    body.classList.remove('is-locked');
+    if (openingGate) {
       openingGate.hidden = true;
-      observeRevealItems();
-      initStarfield();
+      openingGate.classList.remove('is-exiting');
+    }
+    observeRevealItems();
+    initStarfield();
 
-      const targetSection = document.getElementById('section-2');
-      if (targetSection) {
-        targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }, 520);
+    const targetSection = document.getElementById('section-2');
+    if (targetSection) {
+      targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  }
 
+  function unlockExperience() {
+    if (openingGate) {
+      openingGate.classList.add('is-exiting');
+    }
+    if (mainExperience) {
+      mainExperience.hidden = false;
+    }
+
+    window.setTimeout(revealMainContent, 420);
     playBackgroundMusic();
   }
 
-  openSurpriseBtn.addEventListener('click', unlockExperience);
+  if (openSurpriseBtn) {
+    openSurpriseBtn.addEventListener('click', unlockExperience);
+  }
 
-  backToTopBtn.addEventListener('click', () => {
-    const sec2 = document.getElementById('section-2');
-    if (sec2) {
-      sec2.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  });
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', () => {
+      const sec2 = document.getElementById('section-2');
+      if (sec2) {
+        sec2.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  }
 
   /* ========================================================================
      4. GALLERY RENDERING & LIGHTBOX MODAL
@@ -305,7 +289,7 @@
       const card = document.createElement('button');
       card.type = 'button';
       card.className = `memory-card ${item.cardStyle} reveal-item`;
-      card.setAttribute('aria-label', `Buka foto: ${item.caption}`);
+      card.setAttribute('aria-label', `Lihat foto ke-${index + 1}`);
 
       const mediaDiv = document.createElement('div');
       mediaDiv.className = `memory-media ${item.ratioClass}`;
@@ -321,18 +305,8 @@
         img.alt = `${item.alt} (file belum tersedia di ${item.src})`;
       });
 
-      const metaDiv = document.createElement('div');
-      metaDiv.className = 'memory-meta';
-      metaDiv.innerHTML = `<span>${item.tag}</span><span>#${String(index + 1).padStart(2, '0')}</span>`;
-
-      const captionP = document.createElement('p');
-      captionP.className = 'memory-caption';
-      captionP.textContent = item.caption;
-
       mediaDiv.appendChild(img);
       card.appendChild(mediaDiv);
-      card.appendChild(metaDiv);
-      card.appendChild(captionP);
 
       card.addEventListener('click', () => openLightbox(index, card));
       galleryGrid.appendChild(card);
@@ -346,7 +320,7 @@
 
     lightboxImage.src = item.src;
     lightboxImage.alt = item.alt;
-    lightboxCaption.textContent = `${item.caption} (${activeLightboxIndex + 1} / ${total})`;
+    lightboxCaption.textContent = `${activeLightboxIndex + 1} / ${total}`;
   }
 
   function openLightbox(index, triggerEl) {
@@ -365,13 +339,13 @@
     }
   }
 
-  lightboxCloseBtn.addEventListener('click', closeLightbox);
-  lightboxBackdrop.addEventListener('click', closeLightbox);
-  lightboxPrevBtn.addEventListener('click', () => updateLightboxContent(activeLightboxIndex - 1));
-  lightboxNextBtn.addEventListener('click', () => updateLightboxContent(activeLightboxIndex + 1));
+  if (lightboxCloseBtn) lightboxCloseBtn.addEventListener('click', closeLightbox);
+  if (lightboxBackdrop) lightboxBackdrop.addEventListener('click', closeLightbox);
+  if (lightboxPrevBtn) lightboxPrevBtn.addEventListener('click', () => updateLightboxContent(activeLightboxIndex - 1));
+  if (lightboxNextBtn) lightboxNextBtn.addEventListener('click', () => updateLightboxContent(activeLightboxIndex + 1));
 
   document.addEventListener('keydown', (event) => {
-    if (lightboxModal.hidden) return;
+    if (!lightboxModal || lightboxModal.hidden) return;
     if (event.key === 'Escape') {
       closeLightbox();
     } else if (event.key === 'ArrowLeft') {
@@ -395,7 +369,7 @@
   }
 
   /* ========================================================================
-     6. SCROLL REVEAL & ACTIVE SECTION NAVIGATION
+     6. SCROLL REVEAL
      ======================================================================== */
   function observeRevealItems() {
     const items = document.querySelectorAll('.reveal-item');
@@ -415,35 +389,10 @@
           }
         });
       },
-      { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
+      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
     );
 
     items.forEach((el) => observer.observe(el));
-  }
-
-  function initActiveNavHighlight() {
-    const navLinks = Array.from(document.querySelectorAll('.section-nav a'));
-    const sections = navLinks
-      .map((link) => document.querySelector(link.getAttribute('href')))
-      .filter(Boolean);
-
-    if (!('IntersectionObserver' in window) || sections.length === 0) return;
-
-    const navObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = `#${entry.target.id}`;
-            navLinks.forEach((a) => {
-              a.classList.toggle('is-active', a.getAttribute('href') === id);
-            });
-          }
-        });
-      },
-      { threshold: 0.35 }
-    );
-
-    sections.forEach((sec) => navObserver.observe(sec));
   }
 
   /* ========================================================================
@@ -516,5 +465,4 @@
   // Initialize
   applyNicknames();
   renderGallery();
-  initActiveNavHighlight();
 })();
